@@ -1599,4 +1599,4 @@ Uncaught exceptions leave the process in an indeterminate state; it should be lo
 
 ---
 
-*Document finalized and standardized for Class Connect technical architecture revision and technical interviews.*
+* Document finalized and standardized for Class Connect technical architecture revision and technical interviews. *
